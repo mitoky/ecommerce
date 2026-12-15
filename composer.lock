@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f1b5962530fa19feabf2bbeeb68fcb49",
+    "content-hash": "d421dd5d88c5d64c8985d0fdfac0b7d1",
     "packages": [
         {
             "name": "flightphp/core",
