@@ -10,7 +10,7 @@
 
 | Champ                                                   | Valeur                                  |
 | ------------------------------------------------------- | --------------------------------------- |
-| Promotion / groupe                                      | 19                                      |
+| Promotion / groupe                                      | 19A                                     |
 | Date du TD                                              | 15/12/2026                              |
 | Dépôt Git (URL)                                         | https://github.com/mitoky/ecommerce.git |
 | Branche rendue                                          | `main`                                  |
@@ -32,16 +32,16 @@
 
 Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `en cours`, `terminé`, `non fait`.
 
-| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
-| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
-| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` |                       |                   |        |                       |
-| 1     | Table `categorie`, menu issu de la base                           |                       |                   |        |                       |
-| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |        |                       |
-| 3     | Fiche produit                                                     |                       |                   |        |                       |
-| 4     | Backoffice : ajout et liste                                       |                       |                   |        |                       |
-| 5     | Backoffice : modification                                         |                       |                   |        |                       |
-| 6     | Backoffice : suppression, photos multiples                        |                       |                   |        |                       |
-| 7     | CRUD catégorie, validations                                       |                       |                   |        |                       |
+| Étape | Tâche                                                             | Responsable principal     | Aide apportée par                      | Statut  | Commits (hash courts)                                         |
+| ----- | ----------------------------------------------------------------- | ------------------------- | -------------------------------------- | ------- | ------------------------------------------------------------- |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Kevin Jastel RAZANAKOLONA | Mitoky RANDRIAMIHARISOA                | terminé | 479f897, 298863a, 4acbf0b, 4a38974                            |
+| 1     | Table `categorie`, menu issu de la base                           | Mitoky RANDRIAMIHARISOA   | Kevin Jastel RAZANAKOLONA, IA (Claude) | terminé | 7f06222 (menu et pied de page lus dans la base : à committer) |
+| 2     | Table `produit`, liste des produits d'une catégorie               | Mitoky RANDRIAMIHARISOA   | Kevin Jastel RAZANAKOLONA, IA (Claude) | terminé | 7f06222                                                       |
+| 3     | Fiche produit                                                     |                           |                                        |         |                                                               |
+| 4     | Backoffice : ajout et liste                                       |                           |                                        |         |                                                               |
+| 5     | Backoffice : modification                                         |                           |                                        |         |                                                               |
+| 6     | Backoffice : suppression, photos multiples                        |                           |                                        |         |                                                               |
+| 7     | CRUD catégorie, validations                                       |                           |                                        |         |                                                               |
 
 ---
 
@@ -49,12 +49,15 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
-| Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
-|---|---|---|---|---|---|---|---|---|
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
-| | | | | | | | | |
-| | | | | | | | | |
+| Date       | Début | Fin   | Auteur                    | Étape   | Travail réalisé                                                                                                                                                                                                                                                                              | Fichiers touchés                                                                                                                                                                                                                                      | Commit(s)                          | Résultat (OK, partiel, bloqué)         |
+| ---------- | ----- | ----- | ------------------------- | ------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------- |
+| 15/12/2026 | 15:12 | 15:24 | Mitoky RANDRIAMIHARISOA   | 0       | Dépôt de base : récupération du template Hexashop (`index.html`, `products.html`, `single-product.html`)                                                                                                                                                                                     | `public/index.html`, `public/products.html`, `public/single-product.html`                                                                                                                                                                             | 573ed88, 0c5ac6a, f1c8042          | OK                                     |
+| 15/12/2026 | 15:32 | 15:51 | Kevin Jastel RAZANAKOLONA | 0       | Installation de FlightPHP, `public/index.php` (route `/`), `home.php`, copie de `assets/` dans `public/assets/`, création de `partials/header.php`                                                                                                                                           | `public/index.php`, `app/views/home.php`, `public/assets/`, `app/views/partials/header.php`                                                                                                                                                           | 479f897, 298863a, 4acbf0b, 4a38974 | OK                                     |
+| 15/12/2026 | 16:02 | 16:02 | Mitoky RANDRIAMIHARISOA   | 1, 2    | Tables `categories` et `produits` avec données de test, modèles `categorie.php` et `produit.php`, vues `produits.php`, `carte_produit.php`, `404.php`, route `/produits?categorie=` avec pagination (cette version contenait aussi les étapes 3 à 7, retirées ensuite)                       | `sql/schema.sql`, `app/models/categorie.php`, `app/models/produit.php`, `app/views/produits.php`, `app/views/partials/carte_produit.php`, `app/views/404.php`                                                                                         | 7f06222                            | OK                                     |
+| 15/12/2026 | 16:40 | 16:40 | Kevin Jastel RAZANAKOLONA |         | Suppression du `README.md`                                                                                                                                                                                                                                                                   | `README.md`                                                                                                                                                                                                                                           | 632f522                            | OK                                     |
+| 15/12/2026 | 16:40 | 16:40 | Mitoky RANDRIAMIHARISOA   |         | Ajout du fichier `JOURNAL-DE-TRAVAIL.md` vierge                                                                                                                                                                                                                                              | `JOURNAL-DE-TRAVAIL.md`                                                                                                                                                                                                                               | aa80f54                            | OK                                     |
+|            |       |       |                           | 0, 1, 2 | Projet ramené aux étapes 0 à 2 : retrait de la fiche produit, du backoffice, du login, de l'upload et de la table `admins`. Menu et pied de page maintenant générés depuis la table `categories`. Cartes produit sans lien vers la fiche. Reconstruction de `data/shop.db`. Journal complété | `public/index.php`, `app/models/*.php`, `app/views/partials/header.php`, `footer.php`, `carte_produit.php`, `sql/schema.sql`, `data/shop.db`, `JOURNAL-DE-TRAVAIL.md` ; supprimés : `app/views/fiche.php`, `app/views/admin/`, `app/models/admin.php` | à committer                        | partiel (non testé dans le navigateur) |
+
 
 ---
 
@@ -66,61 +69,64 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :** 15/12/2026
+- **Auteur :** Kevin
+- **Outil et modèle :** Claude 
+- **Étape concernée :** Le structure
+- **Objectif visé :** Pour nous aide a bien contruire les fichier et tous
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+Est ce que tu peux me dire les truc a faire dans cette pdf
 ```
 
+
+
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
+```
+L'IA nous donne les structures demandees et les truc qu'on doit copie dans le .zip que Mr nous avais donne
+```
 
-> ...
 
-**Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
+**Utilisation de la réponse :** `utilisée telle quelle` (questions de cadrage, pas de code)
 
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code)
-- **Fichier(s) et commit concernés :**
-- **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
+- **Modifications faites par l'étudiant et raison :** aucune
+- **Vérification :** sans objet
+- **Fichier(s) et commit concernés :** aucun
+- **Explication personnelle :** (à compléter par l'étudiant)
 
 ### Prompt n° 2
 
-- **Date et heure :**
-- **Auteur :**
-- **Outil et modèle :**
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :** 15/12/2026, (16h 20)
+- **Auteur :** Kevin
+- **Outil et modèle :** Claude Sonnet 
+- **Étape concernée :** 2
+- **Objectif visé :** Faire réduire le projet et compléter le journal jusqu'à l'étape 2.
 
 **Prompt envoyé :**
 
 ```text
+La structure du base de donnes
 ```
 
 **Réponse de l'IA (résumé) :**
 
-> ...
+> Juste le strucure et les types et touts
 
-**Utilisation de la réponse :**
+**Utilisation de la réponse :** `utilisée telle quelle` (à confirmer après test)
 
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :**
-- **Fichier(s) et commit concernés :**
-- **Explication personnelle :**
-
-*(ajouter autant de blocs que nécessaire)*
+- **Modifications faites par l'étudiant et raison :** (à compléter)
+- **Vérification :** code relu ; l'IA n'avait pas PHP et n'a pas pu lancer le site. Test à faire : `composer install`, puis `php -S localhost:8000 -t public`, et vérifier `/`, `/produits`, `/produits?categorie=homme`, `femme`, `enfant`, et une URL inconnue (404)
+- **Fichier(s) et commit concernés :** `public/index.php`, `app/models/`, `app/views/`, `sql/schema.sql`, `data/shop.db`, `JOURNAL-DE-TRAVAIL.md` ; commit à faire
+- **Explication personnelle :** (à compléter par l'étudiant)
 
 ### Récapitulatif des prompts
 
-| N° | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
-|---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| N°  | Auteur | Étape   | Utilisation (telle quelle, modifiée, rejetée) | Commit      |
+| --- | ------ | ------- | --------------------------------------------- | ----------- |
+| 1   | Mitoky | 0, 1, 2 | telle quelle                                  | aucun       |
+| 2   | Mitoky | 0, 1, 2 | modifiee                                      | à committer |
 
 ---
 
@@ -162,14 +168,14 @@ git shortlog -sne --all
 
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 |---|---|---|
-| 0 | | |
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
+| 0 | oui | À vérifier dans le navigateur |
+| 1 | oui | Le menu et le pied de page lisent la table `categories` ; à vérifier dans le navigateur |
+| 2 | oui | Liste par catégorie avec pagination (6 par page) ; à vérifier dans le navigateur |
+| 3 | non | Hors périmètre, retiré volontairement |
+| 4 | non | Hors périmètre, retiré volontairement |
+| 5 | non | Hors périmètre, retiré volontairement |
+| 6 | non | Hors périmètre, retiré volontairement |
+| 7 | non | Hors périmètre, retiré volontairement |
 
 ---
 

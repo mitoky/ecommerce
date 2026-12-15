@@ -14,9 +14,9 @@
             <div class="col-lg-3">
                 <h4>Boutique</h4>
                 <ul>
-                    <li><a href="/produits?categorie=homme">Hommes</a></li>
-                    <li><a href="/produits?categorie=femme">Femmes</a></li>
-                    <li><a href="/produits?categorie=enfant">Enfants</a></li>
+                    <?php foreach ($categories as $c): ?>
+                        <li><a href="/produits?categorie=<?= e($c['slug']) ?>"><?= e($c['nom']) ?></a></li>
+                    <?php endforeach; ?>
                 </ul>
             </div>
             <div class="col-lg-12">

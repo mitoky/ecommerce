@@ -5,7 +5,6 @@ PRAGMA foreign_keys = ON;
 
 DROP TABLE IF EXISTS produits;
 DROP TABLE IF EXISTS categories;
-DROP TABLE IF EXISTS admins;
 
 CREATE TABLE categories (
     id    INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -21,12 +20,6 @@ CREATE TABLE produits (
     image        TEXT NOT NULL DEFAULT 'assets/images/single-product-01.jpg',
     categorie_id INTEGER NOT NULL REFERENCES categories(id),
     created_at   TEXT NOT NULL DEFAULT (datetime('now'))
-);
-
-CREATE TABLE admins (
-    id           INTEGER PRIMARY KEY AUTOINCREMENT,
-    login        TEXT NOT NULL UNIQUE,
-    mot_de_passe TEXT NOT NULL
 );
 
 INSERT INTO categories (nom, slug) VALUES
@@ -46,6 +39,3 @@ INSERT INTO produits (nom, description, prix, image, categorie_id) VALUES
     ('Doudoune enfant',    'Doudoune chaude et résistante.',                                49.90, 'assets/images/kid-03.jpg',   3),
     ('Sac en cuir',        'Sac à main en cuir véritable.',                                 79.00, 'assets/images/single-product-01.jpg', 2),
     ('Casquette',          'Casquette ajustable unisexe.',                                  14.00, 'assets/images/single-product-02.jpg', 1);
-
--- Compte backoffice par défaut : admin / admin123  (à changer !)
-INSERT INTO admins (login, mot_de_passe) VALUES ('admin', '$2y$10$IS6GtE1JyUMqgDIqs1okv.QSPve0rKvwVK6dkhTMOgRXFmKVuWCuK');
