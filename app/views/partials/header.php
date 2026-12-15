@@ -1,44 +1,29 @@
+<?php
+$actif = fn(string $m) => ($menu ?? '') === $m ? ' class="active"' : '';
+?>
 <header class="header-area header-sticky">
     <div class="container">
         <div class="row">
             <div class="col-12">
                 <nav class="main-nav">
-                    <!-- ***** Logo Start ***** -->
                     <a href="/" class="logo">
-                        <img src="/assets/images/logo.png">
-
+                        <img src="/assets/images/logo.png" alt="Logo">
                     </a>
-                    <!-- ***** Logo End ***** -->
-                    <!-- ***** Menu Start ***** -->
                     <ul class="nav">
-                        <li class="scroll-to-section"><a href="#top" class="active">Home</a></li>
-                        <li class="scroll-to-section"><a href="#men">Men's</a></li>
-                        <li class="scroll-to-section"><a href="#women">Women's</a></li>
-                        <li class="scroll-to-section"><a href="#kids">Kid's</a></li>
-                        <li class="submenu">
-                            <a href="javascript:;">Pages</a>
-                            <ul>
-                                <li><a href="about.html">About Us</a></li>
-                                <li><a href="products.html">Products</a></li>
-                                <li><a href="single-product.html">Single Product</a></li>
-                                <li><a href="contact.html">Contact Us</a></li>
-                            </ul>
-                        </li>
-                        <li class="submenu">
-                            <a href="javascript:;">Features</a>
-                            <ul>
-                                <li><a href="#">Features Page 1</a></li>
-                                <li><a href="#">Features Page 2</a></li>
-                                <li><a href="#">Features Page 3</a></li>
-                                <li><a rel="nofollow" href="https://templatemo.com/page/4" target="_blank">Template Page 4</a></li>
-                            </ul>
-                        </li>
-                        <li class="scroll-to-section"><a href="#explore">Explore</a></li>
+                        <li><a href="/"<?= $actif('accueil') ?>>Accueil</a></li>
+                        <li><a href="/produits?categorie=homme"<?= $actif('homme') ?>>Hommes</a></li>
+                        <li><a href="/produits?categorie=femme"<?= $actif('femme') ?>>Femmes</a></li>
+                        <li><a href="/produits?categorie=enfant"<?= $actif('enfant') ?>>Enfants</a></li>
+                        <li><a href="/produits"<?= $actif('produits') ?>>Produits</a></li>
+                        <?php if (!empty($_SESSION['admin'])): ?>
+                            <li><a href="/admin"<?= $actif('admin') ?>>Backoffice</a></li>
+                        <?php else: ?>
+                            <li><a href="/admin/login"<?= $actif('admin') ?>>Admin</a></li>
+                        <?php endif; ?>
                     </ul>
-                    <a class='menu-trigger'>
+                    <a class="menu-trigger">
                         <span>Menu</span>
                     </a>
-                    <!-- ***** Menu End ***** -->
                 </nav>
             </div>
         </div>
