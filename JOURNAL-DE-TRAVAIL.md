@@ -10,7 +10,7 @@
 
 | Champ                                                   | Valeur                                  |
 | ------------------------------------------------------- | --------------------------------------- |
-| Promotion / groupe                                      | 19                                      |
+| Promotion / groupe                                      | 19A                                     |
 | Date du TD                                              | 15/12/2026                              |
 | Dépôt Git (URL)                                         | https://github.com/mitoky/ecommerce.git |
 | Branche rendue                                          | `main`                                  |
